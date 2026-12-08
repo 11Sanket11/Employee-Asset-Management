@@ -1,0 +1,4 @@
+SELECT Id, Name, Description
+FROM Account
+WHERE Name LIKE 'Batch Test Account%'
+AND AnnualRevenue != null
